@@ -1,0 +1,13 @@
+fastapi
+uvicorn[standard]
+pydantic-settings
+python-dotenv
+google-genai
+tavily-python
+groq
+reportlab
+python-pptx
+numpy
+matplotlib
+scipy
+pytest
